@@ -2,7 +2,7 @@
 
 Bienvenue sur la page des films réalisé par [https://fr.wikipedia.org/wiki/Marvel_Studios Marvel] ou se présente le célèbre acteur [https://en.wikipedia.org/wiki/Tom_Holland Tom Holland]
 
-#[https://github.com/LilianN0712/WikiSpiderman/wiki/Accueil Page acceuil] 
+#[https://github.com/LilianN0712/WikiSpiderman/wiki/Accueil Page accueil] 
 
 ==Tom Holland==
 [https://en.wikipedia.org/wiki/Tom_Holland Tom Holland] (Thomas Stanley Holland) est un acteur né le 1er juin 1996 à Kingston upon Thames, près de Londres.

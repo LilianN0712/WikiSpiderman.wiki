@@ -5,3 +5,31 @@ Voici la page des films ou se présente l'ancien acteur iconique [https://fr.wik
 #[https://github.com/LilianN0712/WikiSpiderman/wiki/Accueil Page accueil] 
 
 ==Tobey Maguire==
+
+Tobey Maguire a incarné Peter Parker / Spider-Man dans une trilogie officielle réalisée par Sam Raimi, ainsi que dans d'autres films du multivers Marvel.
+
+
+{| class="wikitable"
+|-
+! scope="col" |Spider-Man (2002)
+! scope="col" |Spider-Man 2 (2004)
+! scope="col" |Spider-Man 3 (2007)
+|-
+|<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/6d99d0b6-7737-49ef-ab7e-b9bc38946a3d" />
+|<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/2e6b12ed-1f93-45d3-b010-e3e425a59661" />
+|<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/cc395d18-122e-412b-9ba1-b4a98a98140e" />
+|}
+
+
+===Résumé===
+
+Dans le premier film, Peter Parker un jeune adolescent maladroit est mordu par une araignée génétiquement modifiée. Suite a cette morsure, il obrtient des super pouvoir et affronte le Bouffon Vert (Willem Dafoe).
+
+Dans le second film, Peter Parker galère à concilier sa vie d'étudiant fauché, ses petits boulots (livreur de pizza), sa relation avec Mary Jane Watson et sa mission de justicier.
+
+Dans le dernier film de cette trillogie, Peter Parker doit affronter ses démons intérieurs et trois grands adversaires.
+
+
+==Autres apparitions==
+
+• Spider-Man: No Way Home (2021) : Tobey Maguire reprend son rôle de Peter Parker aux côtés des autres versions de Spider-Man (Tom Holland et Andrew Garfield).

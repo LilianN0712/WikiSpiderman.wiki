@@ -3,6 +3,16 @@
 == L'Accueil ==
 Bienvenue sur la page wiki du meilleur super héros, ''[[L'Homme Araignée]]'' ou bien ''[[Spider-Man]]''.
 
+{| class="wikitable"
+! [[Spider-Man]]
+|-
+
+| <img width="200" height="350" alt="image" src="https://github.com/user-attachments/assets/0e71c487-5947-4a92-a486-4b8314580ce2" />
+|-
+
+| Ligne 2, Cellule 1 
+|}
+
 === LES DIFFERENTES PAGES DE NOTRE WIKI HYPER GENIAL: ===
 
 1. [[Le Spider-Man de Tobey Maguire|https://github.com/LilianN0712/WikiSpiderman/wiki/Tobey-Maguire]]

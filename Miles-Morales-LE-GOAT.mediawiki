@@ -25,9 +25,9 @@
 == ''[[CINEMA]]'' ==
 {| class="wikitable" align="right" style="margin-right: 0em;"
 |-
-| <img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/411f2a22-fd5f-4e0a-bd84-46daf8eaa463" />
+| <img width="236" height="236" alt="image" src="https://github.com/user-attachments/assets/c4f321e5-e37f-4170-85ca-0209e9cf4ab9" />
 |-
-| Image du film Spider-Man: Across the Spider-Verse
+| Image de Miles Morales
 |}
 -Dans le film '''[[Spider-Man: Homecoming|https://fr.wikipedia.org/wiki/Spider-Man:_Homecoming]]''', Aaron Davis, interprété par Donald Glover, fait mention de son neveu. Dans une scène coupée, le prénom du neveu est prononcé : il s'agit de '''Miles'''.
 

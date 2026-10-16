@@ -5,7 +5,7 @@ Bienvenue sur la page wiki du meilleur super héros, ''[[L'Homme Araignée]]'' o
 
 === LES DIFFERENTES PAGES DE NOTRE WIKI HYPER GENIAL: ===
 
-1. [[Le Spider-Man de Tobey Maguire|]]
+1. [[Le Spider-Man de Tobey Maguire|https://github.com/LilianN0712/WikiSpiderman/wiki/Tobey-Maguire]]
 
 2. [[Le Spider-Man de Andrew Garfield|https://github.com/LilianN0712/WikiSpiderman/wiki/Andrew-Garfield]]
 

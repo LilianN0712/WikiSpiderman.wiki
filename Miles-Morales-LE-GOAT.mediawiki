@@ -23,13 +23,12 @@
 
 
 == ''[[CINEMA]]'' ==
-
--Dans le film '''[[Spider-Man: Homecoming|https://fr.wikipedia.org/wiki/Spider-Man:_Homecoming]]''', Aaron Davis, interprété par Donald Glover, fait mention de son neveu. Dans une scène coupée, le prénom du neveu est prononcé : il s'agit de '''Miles'''.
-
--Le personnage est au cœur du film d'animation '''[[Spider-Man: New Generation (Spider-Man: Into the Spider-Verse)|https://fr.wikipedia.org/wiki/Spider-Man:_New_Generation]]''' de [[Peter Ramsey|https://fr.wikipedia.org/wiki/Peter_Ramsey]], [[Bob Persichetti|https://fr.wikipedia.org/wiki/Bob_Persichetti]] et [[Rodney Rothman|https://fr.wikipedia.org/wiki/Rodney_Rothman]], sorti en décembre 2018, ainsi que la suite '''[[Spider-Man: Across the Spider-Verse|https://fr.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse]]''', sortie en 2023. Un troisième volet, '''[[Spider-Man: Beyond the Spider-Verse|https://fr.wikipedia.org/wiki/Spider-Man:_Beyond_the_Spider-Verse]]''', sortira en 2027.
 {| class="wikitable" align="right" style="margin-right: 0em;"
 |-
-| <img width="236" height="295" alt="image" src="https://github.com/user-attachments/assets/18e6728d-3cd7-4eae-b3ad-7dedbbf6ab0e" />
+| <img width="474" height="632" alt="image" src="https://github.com/user-attachments/assets/316a3148-9a8a-4108-90e5-59d67dd5c461" />
 |-
 | Image du film Spider-Man: Across the Spider-Verse
 |}
+-Dans le film '''[[Spider-Man: Homecoming|https://fr.wikipedia.org/wiki/Spider-Man:_Homecoming]]''', Aaron Davis, interprété par Donald Glover, fait mention de son neveu. Dans une scène coupée, le prénom du neveu est prononcé : il s'agit de '''Miles'''.
+
+-Le personnage est au cœur du film d'animation '''[[Spider-Man: New Generation (Spider-Man: Into the Spider-Verse)|https://fr.wikipedia.org/wiki/Spider-Man:_New_Generation]]''' de [[Peter Ramsey|https://fr.wikipedia.org/wiki/Peter_Ramsey]], [[Bob Persichetti|https://fr.wikipedia.org/wiki/Bob_Persichetti]] et [[Rodney Rothman|https://fr.wikipedia.org/wiki/Rodney_Rothman]], sorti en décembre 2018, ainsi que la suite '''[[Spider-Man: Across the Spider-Verse|https://fr.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse]]''', sortie en 2023. Un troisième volet, '''[[Spider-Man: Beyond the Spider-Verse|https://fr.wikipedia.org/wiki/Spider-Man:_Beyond_the_Spider-Verse]]''', sortira en 2027.

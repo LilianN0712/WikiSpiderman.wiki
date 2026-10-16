@@ -25,7 +25,7 @@
 == ''[[CINEMA]]'' ==
 {| class="wikitable" align="right" style="margin-right: 0em;"
 |-
-| <img width="474" height="632" alt="image" src="https://github.com/user-attachments/assets/316a3148-9a8a-4108-90e5-59d67dd5c461" />
+| <img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/411f2a22-fd5f-4e0a-bd84-46daf8eaa463" />
 |-
 | Image du film Spider-Man: Across the Spider-Verse
 |}

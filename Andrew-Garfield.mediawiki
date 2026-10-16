@@ -1,12 +1,20 @@
 =Spiderman Andrew Garfield=
 
-Voici [[Andrew Garfield]] le meilleur spiderman pour certains d'entre vous.
+voici Andrew Garfield :
 
-<img width="125" height="250" alt="Spider-Man-Andrew-Garfield" src="https://github.com/user-attachments/assets/a6062827-678b-4649-a995-c8f54e402783" />
+Il remporte le British Academy Television Award du meilleur acteur pour son rôle dans le film anglais Boy A (2007) avant d'être révélé au public international par le premier rôle masculin du drame indépendant Never Let Me Go et un second rôle dans le biopic The Social Network.
+Son évolution cinématographique se caractérise par un passage fluide entre le cinéma indépendant britannique, les grands blockbusters hollywoodiens et les drames d'auteur exigeants
 
-Andrew Garfield a réalisé plusieurs films en tant que spiderman  
+Il pourrait être qualifié par certain d'entre vous comme le meilleur des spidermans mais même si Andrew Garfield est souvent salué pour son jeu d'acteur intense et son agilité physique sous le masque, il est aussi critiqué pour avoir donné un Peter Parker trop cool et peu fidèle au cliché du lycéen maladroit.
 
-{| class="wikitable"
+
+
+===Andrew Garfield a réalisé plusieurs films en tant que spiderman :===
+
+
+
+{|
+|{| class="wikitable"
 |-
 ! scope="col" |Film
 ! scope="col" |Date de sortie
@@ -23,6 +31,8 @@ Andrew Garfield a réalisé plusieurs films en tant que spiderman
 |Spider-Man: No Way Home
 |15 décembre 2021 en France
 |Jon Watts
+|}
+|<img width="450" height="320" alt="image" src="https://github.com/user-attachments/assets/36245ba2-bb16-4663-b5ab-2f1f67a6d249" />
 |}
 
 

@@ -1,6 +1,6 @@
-== ''[[Presentation]]'' ==
+== ''[[Présentation]]'' ==
 
-Bienvenue sur la page ou se présente le célèbre acteur [https://en.wikipedia.org/wiki/Tom_Holland Tom Holland]
+Bienvenue sur la page sur le célèbre acteur [https://en.wikipedia.org/wiki/Tom_Holland Tom Holland]
 
 #[https://github.com/LilianN0712/WikiSpiderman/wiki/Accueil Page accueil] 
 
@@ -22,16 +22,16 @@ Mais on le connait sous le nom de Peter Parker / Spider-Man, qui réside dans l'
 ! Film !! Date de sortie !! Réalisateur
 |-
 
-| ''[[Spider-Man: Homecoming]]'' || 2017 || [[Jon Watts]]
+| [https://fr.wikipedia.org/wiki/Spider-Man:_Homecoming Spider-Man: Homecoming] || 2017 || [https://fr.wikipedia.org/wiki/Jon_Watts Jon Watts]
 |-
 
-| ''[[Spider-Man: Far From Home]]'' || 2019 || [[Jon Watts]]
+| ''[[Spider-Man: Far From Home]]'' || 2019 || [https://fr.wikipedia.org/wiki/Jon_Watts Jon Watts]
 |-
 
-| ''[[Spider-Man: No Way Home]]'' || 2021 || [[Jon Watts]]
+| ''[[Spider-Man: No Way Home]]'' || 2021 || [https://fr.wikipedia.org/wiki/Jon_Watts Jon Watts]
 |-
 
-| ''[[Spider-Man: Brand New Day]]'' || 2026 || [[Destin Daniel Cretton]]
+| ''[[Spider-Man: Brand New Day]]'' || 2026 || [https://fr.wikipedia.org/wiki/Destin_Daniel_Cretton Destin Daniel Cretton]
 |}
 
 ====Spider-Man: Homecoming :====

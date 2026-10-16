@@ -4,7 +4,7 @@ Bienvenue sur la page des films réalisé par [https://fr.wikipedia.org/wiki/Mar
 
 ==Tom Holland==
 Tom Holland (Thomas Stanley Holland) est un acteur né le 1er juin 1996 à Kingston upon Thames, près de Londres
-Mais on le connait sous le nom de Peter Parker / Spider-Man, qui réside dans l'univers cinématographique Marvel, à partir de Captain America: Civil War (2016), le premier film Spider-Man
+Mais on le connait sous le nom de Peter Parker / Spider-Man, qui réside dans l'univers cinématographique Marvel, son première apparition eu lieu dans le film Captain America: Civil War (2016), mais le premier film Spider-Man ou il est présent est le Spider-Man: Homecoming (2017)
 
 <img width="250" height="376" alt="image" src="https://github.com/user-attachments/assets/6f56b88a-2866-410a-a036-ed55ff0492da" />
 

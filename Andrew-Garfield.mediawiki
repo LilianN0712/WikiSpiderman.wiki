@@ -1,0 +1,28 @@
+=Spiderman Andrew Garfield=
+
+Voici [[Andrew Garfield]] le meilleur spiderman pour certains d'entre vous.
+
+<img width="125" height="250" alt="Spider-Man-Andrew-Garfield" src="https://github.com/user-attachments/assets/a6062827-678b-4649-a995-c8f54e402783" />
+
+Andrew Garfield a réalisé plusieurs films en tant que spiderman  
+
+{| class="wikitable"
+|-
+! scope="col" |Film
+! scope="col" |Date de sortie
+! scope="col" |Réalisateur
+|-
+|The Amazing Spider-Man
+|4 juillet 2012 en France
+|Marc Webb
+|-
+|The Amazing Spider-Man II
+|30 avril 2014 en France
+|Marc Webb
+|-
+|Spider-Man: No Way Home
+|15 décembre 2021 en France
+|Jon Watts
+|}
+
+

@@ -2,15 +2,14 @@
 
 == L'Accueil ==
 Bienvenue sur la page wiki du meilleur super héros, ''[[L'Homme Araignée]]'' ou bien ''[[Spider-Man]]''.
-
-{| class="wikitable"
-! [[Spider-Man]]
+Spider-Man est un des super héros les plus populaires depuis août 1962. Il voit le jour grâce au scénariste ''[[Stan Lee | https://fr.wikipedia.org/wiki/Stan_Lee]]'' et au dessinateur ''[[Steve Ditko|https://fr.wikipedia.org/wiki/Steve_Ditko]]''.               
+{| class="wikitable" align="right" style="margin-right: 1em;"
 |-
 
-| <img width="200" height="350" alt="image" src="https://github.com/user-attachments/assets/0e71c487-5947-4a92-a486-4b8314580ce2" />
+| <img width="473" height="593" alt="image de Spider-man" src="https://github.com/user-attachments/assets/5cd5c78a-3bd0-4753-918e-60daece25ebd" />
 |-
 
-| Ligne 2, Cellule 1 
+| Dessin d'un comics de Spider-Man
 |}
 
 === LES DIFFERENTES PAGES DE NOTRE WIKI HYPER GENIAL: ===

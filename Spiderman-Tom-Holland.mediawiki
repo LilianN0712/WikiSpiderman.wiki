@@ -3,6 +3,37 @@
 Bienvenue sur la page des films réalisé par [https://fr.wikipedia.org/wiki/Marvel_Studios Marvel] ou se présente le célèbre acteur [https://en.wikipedia.org/wiki/Tom_Holland Tom Holland]
 
 ==Tom Holland==
-<img src="https://en.wikipedia.org/wiki/Tom_Holland#/media/File:TomHolland-byPhilipRomano.jpg">
+Tom Holland (Thomas Stanley Holland) est un acteur né le 1er juin 1996 à Kingston upon Thames, près de Londres
+l'accède à la renommée mondiale en incarnant Peter Parker / Spider-Man dans l'univers cinématographique Marvel, à partir de Captain America: Civil War (2016)
+
+<img width="300" height="500" alt="L'image de Tom Holland" src="https://fr.wikipedia.org/wiki/Tom_Holland_(acteur)#/media/Fichier:TomHolland-byPhilipRomano4.jpg" />
+Tom Holland en 2026
 
 ==Les Films(ordre chronologique)==
+{| class="wikitable sortable"
+|+ Films Spider-Man avec Tom Holland
+|-
+! Film !! Date de sortie !! Réalisateur
+|-
+
+| ''[[Captain America: Civil War]]'' || 2016 || [[Anthony et Joe Russo]]
+|-
+
+| ''[[Spider-Man: Homecoming]]'' || 2017 || [[Jon Watts]]
+|-
+
+| ''[[Avengers: Infinity War]]'' || 2018 || [[Anthony et Joe Russo]]
+|-
+
+| ''[[Avengers: Endgame]]'' || 2019 || [[Anthony et Joe Russo]]
+|-
+
+| ''[[Spider-Man: Far From Home]]'' || 2019 || [[Jon Watts]]
+|-
+
+| ''[[Spider-Man: No Way Home]]'' || 2021 || [[Jon Watts]]
+|-
+
+| ''[[Spider-Man: Brand New Day]]'' || 2026 || [[Destin Daniel Cretton]]
+|}
+ 

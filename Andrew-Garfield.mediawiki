@@ -2,7 +2,7 @@
 
 *Bienvenu sur la page d'Andrew Garfield spiderman
 
-#[https://github.com/LilianN0712/WikiSpiderman/wiki/Acceuil Page acceuil]
+#[[Page accueil|https://github.com/LilianN0712/WikiSpiderman/wiki/Accueil]]
 
 voici Andrew Garfield :
 
